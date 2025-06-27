@@ -14,4 +14,4 @@ git clone https://github.com/RCOSDP/weko-document.git
 cd weko-document
 cd docs
 npm install
-
+```
